@@ -1,0 +1,9 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/build.py
+!/template.html
+!/test_build.py
+!/lesson.template.json
